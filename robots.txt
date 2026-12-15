@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qbicorn.github.io/sitemap.xml
+Sitemap: https://qbicorn.github.io/skydiver/sitemap.xml

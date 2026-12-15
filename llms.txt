@@ -1,0 +1,6 @@
+# Tarfase open source
+
+> Free, open-source tools by Tarfase (https://tarfase.com), the decision memory for AI coding teams.
+
+- [Tarfase Skydiver](https://qbicorn.github.io/skydiver/): open-source OpenAI Skydive alternative for macOS. You speak, it clicks, it remembers your team's decisions. Any model or your ChatGPT plan. MIT. Code: https://github.com/qbicorn/skydiver
+- [Tarfase Switch](https://github.com/qbicorn/tarfase-switch): one desktop app to switch API providers, MCP servers, skills and prompts across Claude Code, Codex, Gemini CLI, OpenCode and other AI coding tools, connected to your team's Tarfase decisions. macOS, Windows, Linux. MIT.
